@@ -1,0 +1,13 @@
+# Blender 4.5.3 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl Material
+Ns 1000.000000
+Ka 0.962963 0.962963 0.962963
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 16.049999
+d 0.562290
+illum 6
+map_Kd texture.png
