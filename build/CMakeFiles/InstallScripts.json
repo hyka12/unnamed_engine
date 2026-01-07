@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/hyka/usb/code/c++/unnamed_engine/build/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/glfw/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/glfw/src/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/glfw/docs/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/assimp/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/assimp/code/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/assimp/test/cmake_install.cmake",
+		"/home/hyka/usb/code/c++/unnamed_engine/build/lib/assimp/test/headercheck/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
