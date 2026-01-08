@@ -98,12 +98,12 @@ int main(int argc, char** argv) {
     glEnable(GL_DEPTH_TEST);
 
     GL_Shader_Program basic_shader;
-    basic_shader.add_shader(GL_Shader("resources/shaders/model_loading.vs", GL_VERTEX_SHADER)); 
-    basic_shader.add_shader(GL_Shader("resources/shaders/model_loading.fs", GL_FRAGMENT_SHADER)); 
+    basic_shader.add_shader(GL_Shader("../resources/shaders/model_loading.vs", GL_VERTEX_SHADER)); 
+    basic_shader.add_shader(GL_Shader("../resources/shaders/model_loading.fs", GL_FRAGMENT_SHADER)); 
     basic_shader.link_shader();
 
     Log_Stopwatch(log, "loading model");
-    Model backpack("resources/objects/backpack/backpack.obj");
+    Model backpack("../resources/objects/backpack/backpack.obj");
     Log_Stopwatch(log, "loading model"); 
 
     while (!glfwWindowShouldClose(glfw_window))

@@ -51,7 +51,7 @@ std::vector<Token> tokenize_config(const char* path){
 
 void get_display_settings(Display_Info* display_info){
 
-    std::vector<Token> tokens = tokenize_config("configs/settings.ini");
+    std::vector<Token> tokens = tokenize_config("../configs/settings.ini");
 
     for (Token t : tokens){
         std::string setting_name = rm_spaces(t.category) + "." + rm_spaces(t.value_name);
@@ -84,7 +84,7 @@ void get_display_settings(Display_Info* display_info){
 std::vector<Action> get_input_actions() {
     std::vector<Action> input_actions;
 
-    std::vector<Token> tokens = tokenize_config("configs/keybinds/default.ini");
+    std::vector<Token> tokens = tokenize_config("../configs/keybinds/default.ini");
     for (Token tok : tokens){
 
         Action t_act;
