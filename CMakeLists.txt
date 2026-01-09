@@ -4,8 +4,9 @@ project(Engine)
 add_subdirectory(${CMAKE_SOURCE_DIR}/lib/glfw)
 add_subdirectory(${CMAKE_SOURCE_DIR}/lib/assimp)
 
-file(GLOB C_SOURCES "${CMAKE_SOURCE_DIR}/src/*.c")
+target_compile_options(assimp PRIVATE -Wno-error=maybe-uninitialized)
 
+file(GLOB C_SOURCES "${CMAKE_SOURCE_DIR}/src/*.c")
 file(GLOB CXX_SOURCES "${CMAKE_SOURCE_DIR}/src/*.cpp")
 add_executable(Engine ${C_SOURCES} ${CXX_SOURCES})
 
